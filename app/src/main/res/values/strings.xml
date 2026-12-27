@@ -1,3 +1,21 @@
 <resources>
     <string name="app_name">Aleph Sigma</string>
+    <string name="brand_core_label">SYSTEM CORE · ℵ₁</string>
+    <string name="brand_title_prefix">NEUROBIN </string>
+    <string name="brand_title_suffix">ALEPH-Σ</string>
+    <string name="node_badge_id">SQ-3000_G6</string>
+    <string name="engine_version_omega">v28.3.1-OMEGA</string>
+
+    <string name="nav_dash">Dash</string>
+    <string name="nav_omega">Omega</string>
+    <string name="nav_loop">Bucle</string>
+    <string name="nav_node">Nodo</string>
+    <string name="nav_diag">Diag</string>
+
+    <string name="cd_open_orcid">Open ORCID profile in browser</string>
+    <string name="cd_export_csv">Export telemetry logs as CSV</string>
+    <string name="cd_refresh_diagnostics">Refresh device diagnostics</string>
+    <string name="cd_scramble_keypad">Permute Cantor dynamo keypad</string>
+    <string name="cd_clear_pin">Clear keypad sequence</string>
+    <string name="cd_copy_script">Copy Termux script</string>
 </resources>
